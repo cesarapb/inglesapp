@@ -1,0 +1,8 @@
+{
+  "name": "LingoLens AI",
+  "description": "An immersive English learning application powered by Gemini. Identify objects from images, practice pronunciation with real-time feedback, and test your knowledge with AI-generated exams. LingoLens makes learning English interactive and fun.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
